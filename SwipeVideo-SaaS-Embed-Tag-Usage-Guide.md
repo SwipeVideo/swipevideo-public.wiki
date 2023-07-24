@@ -5,7 +5,7 @@
 Embed tags into your website.
 ``` HTML
 <script src="https://swipevideo.site/libs/embedcdn.js"></script>
-<div class="sv-embed" data-cid="89550cebf6"></div>
+<div class="sv-embed" data-cid="ca3e7b6b99"></div>
 ```
 
 ### Attributes
