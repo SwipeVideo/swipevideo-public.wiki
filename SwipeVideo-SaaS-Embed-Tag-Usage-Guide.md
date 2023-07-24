@@ -28,7 +28,7 @@ Embed tags into your website.
 Example of use.
 ``` HTML
 <script src="https://swipevideo.site/libs/embedcdn.js"></script>
-<div class="sv-embed" data-cid="89550cebf6" data-ref="player" data-playwithfullscreen="false"></div>
+<div class="sv-embed" data-cid="ca3e7b6b99" data-ref="player" data-playwithfullscreen="false"></div>
 <button onclick="play()">Play</button>
 <button onclick="pause()">Pause</button>
 <button onclick="rewind()">Rewind</button>
